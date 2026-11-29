@@ -1,5 +1,5 @@
 ---
-title: "Zero-Day | Security Assignment"
+title: "Zero-Day"
 ---
 
 # Sappwat Tantarach
