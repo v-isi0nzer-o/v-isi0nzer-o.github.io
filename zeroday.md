@@ -2,14 +2,9 @@
 title: "Zero-Day"
 ---
 
-# Sappwat Tantarach
-...
-
 ## Keyword
 
 - **Zero-Day**
-
----
 
 ## Definition
 
