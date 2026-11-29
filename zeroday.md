@@ -1,7 +1,6 @@
 ---
 title: "Zero-Day | Sappwat Tantarach"
 ---
-# **Sappwat Tantarach**
 
 ## Keyword
 
