@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="269" height="34" viewBox="0 0 269 34" role="img" aria-label="Email: your.email@example.com">
+<defs>
+<linearGradient id="bg0" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1f27"/><stop offset="1" stop-color="#0b0e13"/></linearGradient>
+<linearGradient id="st0" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#63deff" stop-opacity="0.85"/><stop offset="0.45" stop-color="#2d333b"/><stop offset="1" stop-color="#2d333b"/></linearGradient>
+<filter id="gl0" x="-200%" y="-200%" width="500%" height="500%"><feGaussianBlur stdDeviation="2.6"/></filter>
+</defs>
+<rect x="0.5" y="0.5" width="268" height="33" rx="8" fill="url(#bg0)" stroke="url(#st0)"/>
+<path d="M8.5 0.5 H65 V33.5 H8.5 A8 8 0 0 1 0.5 25.5 V8.5 A8 8 0 0 1 8.5 0.5 Z" fill="#63deff" fill-opacity="0.12"/>
+<line x1="65" y1="1" x2="65" y2="33" stroke="#63deff" stroke-opacity="0.35"/>
+<line x1="9" y1="1.2" x2="260" y2="1.2" stroke="#ffffff" stroke-opacity="0.06"/>
+<text x="13" y="21.2" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="12" font-weight="700" letter-spacing="1" fill="#63deff" textLength="38.9" lengthAdjust="spacing">EMAIL</text>
+<text x="81" y="21.6" font-family="'JetBrains Mono','SF Mono','Cascadia Code',Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="13" font-weight="600" fill="#e6edf3" textLength="171.6" lengthAdjust="spacing">your.email@example.com</text>
+</svg>
